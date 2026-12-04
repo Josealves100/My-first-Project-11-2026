@@ -1,4 +1,4 @@
-# My-first-Project-11-2026
+# My assinatura Project-11-2026
 <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color: #1a1a1a; background-color: #f4f6f9; padding: 16px 24px; border-radius: 6px; max-width: 720px; width: 100%;">
 <tr>
 <!-- Coluna 1: Copos Slush Puppie & ICEE -->

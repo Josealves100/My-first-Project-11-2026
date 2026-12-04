@@ -29,7 +29,7 @@ Visit us at:
 </td>
 <!-- LinkedIn -->
 <td valign="middle">
-<a href="https://www.linkedin.com/company/COLE_AQUI_O_PERFIL" target="_blank" style="text-decoration: none;">
+<a href="https://www.linkedin.com/company/COLE_www.linkedin.com/in/jose-nilton-alves-05715894" target="_blank" style="text-decoration: none;">
 <img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" alt="LinkedIn" width="22" height="22" style="display: block; border: 0;" />
 </a>
 </td>
